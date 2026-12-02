@@ -19,7 +19,9 @@
     radial-gradient(ellipse at 85% 0%, rgba(139, 92, 246, 0.1), transparent 38%),
     radial-gradient(ellipse at 0% 45%, rgba(34, 211, 238, 0.055), transparent 40%),
     linear-gradient(155deg, #192131, #141b29 50%, #101624);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 28px 90px rgba(0, 0, 0, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 28px 90px rgba(0, 0, 0, 0.3);
 }
 
 .team-orb {
@@ -55,7 +57,13 @@
 }
 
 .team-header h2 strong {
-  background: linear-gradient(135deg, #f8fafc, var(--section-accent) 34%, var(--section-accent-2) 72%, var(--section-accent-3));
+  background: linear-gradient(
+    135deg,
+    #f8fafc,
+    var(--section-accent) 34%,
+    var(--section-accent-2) 72%,
+    var(--section-accent-3)
+  );
   -webkit-background-clip: text;
   background-clip: text;
 }
@@ -131,13 +139,15 @@
   overflow: visible;
   transform-style: preserve-3d;
   transform: rotateX(var(--card-rx)) rotateY(var(--card-ry));
-  transition: border-color 400ms ease, box-shadow 400ms ease;
+  transition:
+    border-color 400ms ease,
+    box-shadow 400ms ease;
   -webkit-tap-highlight-color: transparent;
 }
 
 .team-card::before,
 .team-card::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   border-radius: inherit;
@@ -153,7 +163,11 @@
 }
 
 .team-card::after {
-  background: radial-gradient(ellipse at var(--card-light-x) var(--card-light-y), rgba(218, 230, 255, 0.065), transparent 65%);
+  background: radial-gradient(
+    ellipse at var(--card-light-x) var(--card-light-y),
+    rgba(218, 230, 255, 0.065),
+    transparent 65%
+  );
   transform: translateZ(1px);
 }
 
@@ -173,7 +187,10 @@
 }
 
 .team-card.is-card-pressed {
-  box-shadow: 5px 6px 18px rgba(3, 7, 15, 0.48), -3px -3px 12px rgba(87, 100, 138, 0.15), inset 1px 1px 2px rgba(225, 232, 255, 0.08);
+  box-shadow:
+    5px 6px 18px rgba(3, 7, 15, 0.48),
+    -3px -3px 12px rgba(87, 100, 138, 0.15),
+    inset 1px 1px 2px rgba(225, 232, 255, 0.08);
 }
 
 .team-card-visual {
@@ -187,7 +204,10 @@
   background:
     radial-gradient(ellipse at 50% 70%, rgba(128, 100, 192, 0.14), transparent 60%),
     linear-gradient(145deg, #111724, #0e1420);
-  box-shadow: inset 5px 5px 14px rgba(0, 0, 0, 0.4), inset -2px -2px 5px rgba(125, 139, 180, 0.08), 0 1px 1px rgba(215, 224, 255, 0.06);
+  box-shadow:
+    inset 5px 5px 14px rgba(0, 0, 0, 0.4),
+    inset -2px -2px 5px rgba(125, 139, 180, 0.08),
+    0 1px 1px rgba(215, 224, 255, 0.06);
   transform: translateZ(var(--visual-depth));
   transition: transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -246,7 +266,10 @@
   border: 1px solid rgba(142, 220, 237, 0.12);
   border-radius: 999px;
   background: linear-gradient(145deg, #202f40, #17232f);
-  box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.25), -2px -2px 6px rgba(100, 124, 159, 0.09), inset 0 1px 0 rgba(207, 243, 255, 0.06);
+  box-shadow:
+    3px 3px 7px rgba(0, 0, 0, 0.25),
+    -2px -2px 6px rgba(100, 124, 159, 0.09),
+    inset 0 1px 0 rgba(207, 243, 255, 0.06);
   transform: translateZ(var(--badge-depth));
 }
 
@@ -256,7 +279,9 @@
   font-size: clamp(1.25rem, 2.5vw, 1.5rem);
   line-height: 1.5;
   font-weight: 950;
-  text-shadow: 0 2px 1px rgba(0, 0, 0, 0.55), 0 5px 12px rgba(0, 0, 0, 0.25);
+  text-shadow:
+    0 2px 1px rgba(0, 0, 0, 0.55),
+    0 5px 12px rgba(0, 0, 0, 0.25);
   transform: translateZ(var(--title-depth));
 }
 
@@ -317,7 +342,9 @@
   border: 1px solid rgba(166, 188, 223, 0.055);
   border-radius: 999px;
   background: #151e2b;
-  box-shadow: inset 2px 2px 4px rgba(2, 6, 13, 0.34), inset -1px -1px 3px rgba(98, 121, 157, 0.1);
+  box-shadow:
+    inset 2px 2px 4px rgba(2, 6, 13, 0.34),
+    inset -1px -1px 3px rgba(98, 121, 157, 0.1);
 }
 
 @media (min-width: 560px) {
@@ -505,7 +532,9 @@
     radial-gradient(ellipse at 85% 0%, rgba(139, 92, 246, 0.075), transparent 38%),
     radial-gradient(ellipse at 0% 45%, rgba(34, 211, 238, 0.07), transparent 40%),
     linear-gradient(155deg, #f7f9fd, #edf2f8 52%, #e8eef7);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 20px 55px rgba(42, 57, 83, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 20px 55px rgba(42, 57, 83, 0.12);
 }
 
 :host-context(html[data-theme='light']) .team-header h2 strong {
@@ -534,7 +563,11 @@
 }
 
 :host-context(html[data-theme='light']) .team-card::after {
-  background: radial-gradient(ellipse at var(--card-light-x) var(--card-light-y), rgba(255, 255, 255, 0.5), transparent 68%);
+  background: radial-gradient(
+    ellipse at var(--card-light-x) var(--card-light-y),
+    rgba(255, 255, 255, 0.5),
+    transparent 68%
+  );
 }
 
 :host-context(html[data-theme='light']) .team-card.is-card-engaged {
@@ -551,14 +584,18 @@
   background:
     radial-gradient(ellipse at 50% 72%, rgba(122, 94, 190, 0.11), transparent 64%),
     linear-gradient(145deg, #f8faff, #eaf0f8);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 3px 10px rgba(39, 54, 78, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 3px 10px rgba(39, 54, 78, 0.08);
 }
 
 :host-context(html[data-theme='light']) .team-card-kicker {
   color: #126078;
   border-color: #c5e1e9;
   background: linear-gradient(145deg, #f2fbfd, #e5f3f8);
-  box-shadow: 0 2px 7px rgba(35, 67, 86, 0.1), inset 0 1px 0 #fff;
+  box-shadow:
+    0 2px 7px rgba(35, 67, 86, 0.1),
+    inset 0 1px 0 #fff;
 }
 
 :host-context(html[data-theme='light']) .team-card h3 {
@@ -578,7 +615,9 @@
   color: #334258;
   border-color: #d8e0eb;
   background: linear-gradient(145deg, #f9fbfe, #e8eef6);
-  box-shadow: 0 2px 5px rgba(37, 51, 75, 0.08), inset 0 1px 0 #fff;
+  box-shadow:
+    0 2px 5px rgba(37, 51, 75, 0.08),
+    inset 0 1px 0 #fff;
 }
 
 @media (max-width: 767px) {
@@ -698,7 +737,9 @@
 @media (max-width: 767px) {
   // Leave the right side of the portrait clear for the character button.
   .team-card-visual .team-portrait,
-  .team-card-visual .living-portrait-image { left: 32%; }
+  .team-card-visual .living-portrait-image {
+    left: 32%;
+  }
 
   .living-portrait-toggle {
     inset-inline-start: 8px;
