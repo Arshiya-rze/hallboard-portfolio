@@ -200,8 +200,6 @@ export class HeroSection {
         ? mix(16, 12, mobile)
         : mix(narrow ? 8 : mix(14, 28, dimensions.compactness), 23, mobile);
       setInlineStyle(browser, '--cta-gap', `${ctaGap.toFixed(1)}px`);
-      const ctaLift = dimensions.laptopViewport ? mix(0, -30, mobile) : 0;
-      setInlineStyle(browser, '--cta-lift', `${ctaLift.toFixed(1)}px`);
       const brandInset = mix(narrow ? 22 : clamp(dimensions.width * 0.04, 22, 48), 22, mobile);
       setInlineStyle(browser, '--brand-inset', `${brandInset.toFixed(1)}px`);
       const targetX = frameWidth / 2 - mix(15, 10, mobile) - brandInset - 14;
