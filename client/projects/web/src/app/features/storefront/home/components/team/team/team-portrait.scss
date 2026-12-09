@@ -61,6 +61,7 @@
 
 .living-portrait-depth {
   position: absolute;
+  z-index: 4;
   inset: 0;
   transform: translate3d(var(--portrait-x), var(--portrait-y), 0);
   transform-origin: 50% 45%;
@@ -137,7 +138,7 @@
 
 .living-portrait-toggle {
   position: absolute;
-  z-index: 3;
+  z-index: 5;
   inset-inline-start: 20px;
   bottom: 12px;
   min-height: 38px;
@@ -308,14 +309,17 @@
 }
 
 @media (max-width: 767px) {
-  // Mobile cards use a flat paint plane for reliable touch hit testing.
-  // Supply explicit enlargement instead of relying on perspective's Z scale.
+  // Keep the portrait's 3D plane local to its visual frame. This avoids
+  // flattening the character on mobile Safari while leaving card text flat.
   .team-card--living .living-portrait {
-    transform-style: flat;
+    perspective: 900px;
+    transform-style: preserve-3d;
   }
 
   .is-portrait-active .living-portrait-depth {
-    transform: translateY(-18px) scale(1.22);
+    transform:
+      translate3d(0, calc(-18px * var(--portrait-pop)), calc(64px * var(--portrait-pop)))
+      scale(1.22);
     transform-origin: 32% 45%;
   }
 }
